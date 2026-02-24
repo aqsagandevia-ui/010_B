@@ -35,11 +35,6 @@ header {
     text-align: center;
 }
 
-.container {
-    width: 90%;
-    margin: 30px auto;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;
